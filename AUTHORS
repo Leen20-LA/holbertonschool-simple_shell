@@ -1,0 +1,12 @@
+# This file lists all individuals having contributed content to the repository.
+
+Leen Alluwayhiq <https://github.com/Leen20-LA>
+  - Task 0: README.md, man_1_simple_shell, AUTHORS
+    - Task 4: command search in the PATH (path.c)
+      - Task 5: exit built-in (builtins.c)
+        - Task 6: env built-in (builtins.c)
+
+Rimas Sabi <https://github.com/RimasSabi>
+   - Task 1: Betty style check of the whole code
+       - Task 2: main loop, prompt, reading input, running commands (main.c, execute.c)
+           - Task 3: commands with arguments (parse.c)
