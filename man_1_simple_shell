@@ -42,8 +42,15 @@ environment variable, in order, and executes the first match. If the command
 is not found, no new process is created and an error message is printed.
 .SH BUILTINS
 .TP
-.B exit
-Exits the shell with the exit status of the last executed command.
+.B exit \fR[\fIn\fR]
+Exits the shell with status
+.IR n .
+If
+.I n
+is not given, exits with the exit status of the last executed command.
+If
+.I n
+is not a valid number, prints an "Illegal number" error and sets the status to 2.
 .TP
 .B env
 Prints the current environment, one variable per line, in the form
@@ -55,7 +62,8 @@ List of directories, separated by colons, searched for commands.
 .SH EXIT STATUS
 .B hsh
 returns the exit status of the last command it executed, 0 if no command was
-executed, and 127 if the last command was not found.
+executed, 126 if the last command was found but could not be executed,
+and 127 if the last command was not found.
 .SH DIAGNOSTICS
 Errors are printed to the standard error in the same format as
 .BR sh (1),

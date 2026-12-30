@@ -57,7 +57,7 @@ $ echo "qwerty" | ./hsh
 
 | Command | Description |
 | ------- | ----------- |
-| `exit`  | Exits the shell with the status of the last command |
+| `exit [n]` | Exits the shell with status `n`, or the status of the last command if `n` is not given. An invalid `n` prints `Illegal number` and sets the status to 2 |
 | `env`   | Prints the current environment |
 
 ## How it works
@@ -73,7 +73,9 @@ $ echo "qwerty" | ./hsh
 ## Exit status
 
 - The status of the last executed command
+- `126` if the command exists but cannot be executed (permission denied)
 - `127` if the command was not found
+- `2` if `exit` gets an invalid number
 
 ## Files
 
